@@ -457,5 +457,4 @@ Perfect for:
 ---
 
 **Made with ❤️ for secure file sharing**
-#   S e c u r e S h a r e  
- 
+#
