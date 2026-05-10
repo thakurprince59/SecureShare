@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: secureshare-backend
+    runtime: python3
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: DEBUG
+        value: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALGORITHM
+        value: HS256
+      - key: CORS_ORIGINS
+        value: '["https://secureshare-frontend.vercel.app"]'
+      - key: MAX_FILE_SIZE
+        value: 104857600
+      - key: ROOM_TIMEOUT_SECONDS
+        value: 3600
+      - key: ROOM_CLEANUP_INTERVAL
+        value: 300
